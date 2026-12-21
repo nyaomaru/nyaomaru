@@ -1,53 +1,51 @@
-## About me
+<div align="center">
 
-<img width="100%" height="120" src="https://github.com/nyaomaru/nyaomaru/blob/main/assets/nyaomaru-crab.gif?raw=true" alt="Moving Nyaomaru" />
+  <img width="100%" src="./assets/nyaomaru-readme.png" alt="Moving Nyaomaru" />
 
-Hi, I’m **Nyaomaru** 😺 Nice to meet you.
+  <br />
 
-I'm a frontend engineer with over 7 years of experience, currently working fully remotely.
+<a href="https://nyaomaru-portfolio.vercel.app/game"><img height="36" alt="Play a game" src="./assets/game.svg" /></a>
+&nbsp;
+<a href="https://nyaomaru-portfolio.vercel.app/"><img height="36" alt="Portfolio" src="./assets/portfolio.svg" /></a>
+&nbsp;
+<a href="https://dev.to/nyaomaru"><img height="36" alt="DEV" src="./assets/dev-followers.svg?v=23176" /></a>
 
-I love **React**, **Vue**, and a little bit of **catnip**!!!
+  <p>
+    Frontend Engineer · OSS Maintainer · Cat
+  </p>
 
-### 🎮 Let's play game - Run Away From Work:
+  <p>
+    I love <b>React</b>, <b>Vue</b>, and a little bit of <b>catnip</b>!!!
+  </p>
 
-<a href="https://nyaomaru-portfolio.vercel.app/game">
-  <img height="36" alt="Game" src="./assets/game.svg" />
-</a>
+</div>
 
-### 🐈 My portfolio site:
+## 😸 About me
 
-<a href="https://nyaomaru-portfolio.vercel.app/">
-  <img height="36" alt="Portfolio" src="./assets/portfolio.svg" />
-</a>
+I'm a frontend engineer with over 7 years of experience,
+currently working fully remotely.
 
-### 📘 I also write technical articles:
+I enjoy building open-source tools, creating little games,
+and bringing developers together through [Necoz](https://github.com/necoz-oss).
 
-<a href="https://dev.to/nyaomaru">
-  <img height="36" alt="DEV follower count" src="./assets/dev-followers.svg?v=23176" />
-</a>
+## 🛠️ What I build with
 
-## My skills
+**Languages**
 
-### 🚀 Languages
+[![Languages](https://skillicons.dev/icons?i=ts,js,html,css,java,php,py)](https://skillicons.dev)
 
-[![My skills](https://skillicons.dev/icons?i=ts,js,html,css,java,php,py)](https://skillicons.dev)
+**Frameworks & Libraries**
 
-### 🧩 Frameworks & Libraries
+[![Frameworks](https://skillicons.dev/icons?i=react,redux,nextjs,vue,nuxtjs,tailwind,spring)](https://skillicons.dev)
 
-[![My skills](https://skillicons.dev/icons?i=react,redux,nextjs,vue,nuxtjs,tailwind,spring)](https://skillicons.dev)
+---
 
+<div align="center">
 
-<a href="https://u8views.com/github/nyaomaru"><img src="https://u8views.com/api/v1/github/profiles/90489696/views/day-week-month-total-count.svg"></a>
+<i>Small. Simple. Useful.</i> 🐈
 
-<!-- ## Github status
+  <a href="https://u8views.com/github/nyaomaru">
+    <img src="https://u8views.com/api/v1/github/profiles/90489696/views/day-week-month-total-count.svg" alt="Profile views" />
+  </a>
 
-I had used company in house account about github, gitlab and bitbucket.🐈
-
-It's just only the tip of an iceberg.⛄
-
-[![Anurag's GitHub stats](https://github-readme-stats-clone-nyaomaru.vercel.app/api?username=nyaomaru)](https://github.com/anuraghazra/github-readme-stats) -->
-
-<!---
-nyaomaru/nyaomaru is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+</div>
