@@ -8,7 +8,7 @@
 &nbsp;
 <a href="https://nyaomaru-portfolio.vercel.app/articles"><img height="36" alt="Portfolio" src="./assets/portfolio.svg" /></a>
 &nbsp;
-<a href="https://dev.to/nyaomaru"><img height="36" alt="DEV" src="./assets/dev-followers.svg?v=24098" /></a>
+<a href="https://dev.to/nyaomaru"><img height="36" alt="DEV" src="./assets/dev-followers.svg?v=24265" /></a>
 
   <p>
     Frontend Engineer · OSS Maintainer · Cat
